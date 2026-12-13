@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="lang-ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نور الرحمن — Noor Al Rahman TV Launcher</title>
+<meta name="description" content="نور الرحمن: شاشة رئيسية إسلامية لأجهزة Android TV — مواقيت الصلاة والأذان، القرآن الكريم، الحديث الشريف، والأذكار. Noor Al Rahman: an Islamic home-screen launcher for Android TV.">
+<meta property="og:title" content="Noor Al Rahman TV Launcher — نور الرحمن">
+<meta property="og:description" content="Prayer times & adhan, Quran, Hadith and Azkar on your Android TV.">
+<meta property="og:image" content="img/home-clock.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#D9B45B;--gold2:#E8C878;--bg:#070B10;--card:#0D141C;--text:#EEF2F6;--dim:#A8B0B8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#1B3A5C55,transparent),var(--bg);color:var(--text);
+ font-family:Amiri,"Segoe UI",Tahoma,serif;font-size:19px;line-height:1.7}
+.lang-ar .en,.lang-en .ar{display:none}
+.lang-en body{font-family:Georgia,"Segoe UI",serif}
+a{color:var(--gold2)}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.brand{display:flex;align-items:center;gap:12px;color:var(--gold);font-weight:700;font-size:24px;text-decoration:none}
+.brand svg{width:38px;height:38px}
+.langbtn{background:transparent;border:1.5px solid var(--gold);color:var(--gold2);border-radius:22px;padding:6px 18px;font:inherit;font-size:16px;cursor:pointer}
+.hero{text-align:center;padding:40px 0 30px}
+.hero h1{font-size:clamp(38px,6vw,64px);margin:0;color:var(--gold);line-height:1.25}
+.hero .sub{font-size:clamp(19px,2.4vw,25px);color:var(--text);margin:10px auto 0;max-width:760px}
+.rule{display:flex;align-items:center;gap:10px;justify-content:center;margin:22px auto;max-width:520px;color:var(--gold)}
+.rule:before,.rule:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1A1205;
+ font-weight:700;font-size:21px;padding:14px 34px;border-radius:40px;text-decoration:none;box-shadow:0 8px 30px #D9B45B33}
+.cta:hover{filter:brightness(1.07)}
+.meta{color:var(--dim);font-size:15px;margin-top:12px}
+.hero img{width:100%;max-width:1000px;border-radius:18px;border:2px solid #D9B45B88;margin-top:34px;box-shadow:0 20px 60px #0009}
+section{padding:46px 0}
+h2{color:var(--gold);font-size:34px;text-align:center;margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid #D9B45B55;border-radius:18px;padding:22px 24px}
+.card .ic{font-size:30px}
+.card h3{color:var(--gold2);margin:6px 0 6px;font-size:23px}
+.card p{margin:0;color:#D3DCE5}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+figure{margin:0;background:var(--card);border:1px solid #D9B45B44;border-radius:14px;overflow:hidden}
+figure img{width:100%;display:block;cursor:zoom-in}
+figcaption{padding:10px 14px;color:var(--dim);font-size:16px;text-align:center}
+ol.steps{counter-reset:s;list-style:none;padding:0;max-width:880px;margin:auto}
+ol.steps li{counter-increment:s;position:relative;background:var(--card);border:1px solid #D9B45B44;border-radius:14px;padding:16px 22px;margin:12px 0;padding-inline-start:70px}
+ol.steps li:before{content:counter(s);position:absolute;inset-inline-start:18px;top:14px;width:36px;height:36px;border-radius:50%;
+ background:var(--gold);color:#1A1205;font-weight:700;display:flex;align-items:center;justify-content:center}
+code{display:block;margin-top:8px;background:#000;border:1px solid #D9B45B55;border-radius:8px;padding:8px 12px;font-size:14px;word-break:break-all;color:var(--gold2);text-align:left}
+.note{max-width:880px;margin:16px auto 0;color:var(--dim);font-size:16px;text-align:center}
+.privacy{max-width:880px;margin:auto}
+.privacy li{margin:6px 0}
+details{max-width:980px;margin:14px auto 0;background:var(--card);border:1px solid #D9B45B33;border-radius:12px;padding:10px 18px}
+summary{cursor:pointer;color:var(--gold2)}
+.photos{font-size:14px;color:var(--dim);columns:2 340px}
+footer{text-align:center;color:var(--dim);padding:40px 0 60px;font-size:16px;border-top:1px solid #D9B45B33;margin-top:30px}
+.lb{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out}
+.lb img{max-width:96vw;max-height:92vh;border-radius:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <a class="brand" href="#"><svg viewBox="0 0 24 24"><g fill="#E6C87A"><circle cx="10.53" cy="16.43" r="1.45"/><circle cx="7.88" cy="15.16" r="1.45"/><circle cx="6.05" cy="12.86" r="1.45"/><circle cx="5.40" cy="10.00" r="1.45"/><circle cx="6.05" cy="7.14" r="1.45"/><circle cx="7.88" cy="4.84" r="1.45"/><circle cx="10.53" cy="3.57" r="1.45"/><circle cx="13.47" cy="3.57" r="1.45"/><circle cx="16.12" cy="4.84" r="1.45"/><circle cx="17.95" cy="7.14" r="1.45"/><circle cx="18.60" cy="10.00" r="1.45"/><circle cx="17.95" cy="12.86" r="1.45"/><circle cx="16.12" cy="15.16" r="1.45"/></g><rect x="10.4" y="16.6" width="3.2" height="1.6" fill="#F3E2B0"/><path d="M12 18.2V21.6M10.6 18.4 9.6 21.4M13.4 18.4l1 3" stroke="#E6C87A" stroke-width="1.1" stroke-linecap="round"/></svg>
+ <span class="ar">نور الرحمن</span><span class="en">Noor Al Rahman</span></a>
+ <button class="langbtn" onclick="toggleLang()"><span class="ar">English</span><span class="en">العربية</span></button>
+</header>
+
+<div class="hero">
+ <h1><span class="ar">نور الرحمن</span><span class="en">Noor Al Rahman</span></h1>
+ <p class="sub"><span class="ar">شاشة رئيسية إسلامية لأجهزة Android TV: مواقيت الصلاة والأذان، القرآن الكريم، الحديث الشريف، والأذكار — في مكان واحد على تلفازك.</span><span class="en">An Islamic home-screen launcher for Android TV: prayer times and adhan, the Holy Quran, Hadith and Azkar — all in one place on your TV.</span></p>
+ <div class="rule">۞</div>
+ <a class="cta" href="https://github.com/HaithamGhanem/noor-al-rahman-tv-launcher/releases/latest/download/NoorAlRahman-TV.apk">⬇ <span class="ar">تحميل التطبيق</span><span class="en">Download the app</span></a>
+ <div class="meta"><span class="ar">الإصدار 1.0 · مجاني بالكامل · بلا إعلانات · يتطلب Android TV 8.0 أو أحدث</span><span class="en">Version 1.0 · Completely free · No ads · Requires Android TV 8.0 or newer</span></div>
+ <img src="img/home-clock.jpg" alt="Noor Al Rahman home screen">
+</div>
+
+<section id="features">
+ <h2><span class="ar">المميزات</span><span class="en">Features</span></h2>
+ <div class="grid">
+ <div class="card"><div class="ic">🕌</div><h3><span class="ar">شاشة رئيسية للتلفاز</span><span class="en">A home screen for your TV</span></h3><p><span class="ar">تحلّ محل الشاشة الرئيسية بتصميم إسلامي أنيق مصمم للريموت، مع أربعة أشكال: كلاسيكي، الساعة الكبيرة، اللوحة الجانبية، وأسود لشاشات OLED.</span><span class="en">Replaces your TV home screen with an elegant Islamic design built for the remote, in four styles: Classic, Big clock, Side panel and pure-black OLED.</span></p></div>
+ <div class="card"><div class="ic">⏰</div><h3><span class="ar">مواقيت الصلاة والأذان</span><span class="en">Prayer times & adhan</span></h3><p><span class="ar">مواقيت دقيقة لأي مدينة مع عدّ تنازلي، والأذان بأصوات مختارة. يوقف الأذانُ ما يُعرض (مثل يوتيوب أو التلاوة) ثم يستأنفه بعده.</span><span class="en">Accurate times for any city with a live countdown and adhan in a choice of voices. The adhan pauses whatever is playing (YouTube, recitation) and resumes it afterwards.</span></p></div>
+ <div class="card"><div class="ic">📖</div><h3><span class="ar">القرآن الكريم</span><span class="en">The Holy Quran</span></h3><p><span class="ar">المصحف كاملًا برسم مجمع الملك فهد، وتلاوات كبار القرّاء مع تلوين الكلمة المقروءة، والترجمة، والتحميل للاستماع دون إنترنت، وعرض بملء الشاشة.</span><span class="en">The full mushaf in the King Fahd Complex script, recitations by renowned reciters with word-by-word highlighting, translation, offline download and full-screen reading.</span></p></div>
+ <div class="card"><div class="ic">📜</div><h3><span class="ar">الحديث الشريف</span><span class="en">Hadith</span></h3><p><span class="ar">صحيح البخاري وصحيح مسلم كاملين مع الترجمة، وبحث بالكلمة أو الرقم أو بالصوت، والاستماع للحديث بصوت رجالي.</span><span class="en">The complete Sahih al-Bukhari and Sahih Muslim with translation; search by word, number or voice, and listen in a male voice.</span></p></div>
+ <div class="card"><div class="ic">📿</div><h3><span class="ar">الأذكار</span><span class="en">Azkar</span></h3><p><span class="ar">أذكار صحيحة فقط: الصباح والمساء والنوم وبعد الصلاة والاستيقاظ، مع عدّاد، وبطاقة «الآن» تقترح ما يناسب الوقت، وتذكير صامت.</span><span class="en">Authentic azkar only — morning, evening, sleep, after prayer and on waking — with a counter, a “Now” card that suggests what suits the time, and silent reminders.</span></p></div>
+ <div class="card"><div class="ic">🌙</div><h3><span class="ar">التاريخ والمناسبات</span><span class="en">Dates & occasions</span></h3><p><span class="ar">التاريخ الهجري والميلادي، والعدّ التنازلي لرمضان والعيدين، والطقس، وآيات وأحاديث متجددة وشاشة توقف.</span><span class="en">Hijri and Gregorian dates, countdown to Ramadan and the two Eids, weather, rotating verses and hadith, and a screensaver.</span></p></div>
+ </div>
+</section>
+
+<section id="screens">
+ <h2><span class="ar">صور من التطبيق</span><span class="en">Screenshots</span></h2>
+ <div class="shots">
+ <figure><img loading="lazy" src="img/home-clock.jpg" alt=""><figcaption><span class="ar">الساعة الكبيرة</span><span class="en">Big clock</span></figcaption></figure>
+ <figure><img loading="lazy" src="img/home-side.jpg" alt=""><figcaption><span class="ar">اللوحة الجانبية</span><span class="en">Side panel</span></figcaption></figure>
+ <figure><img loading="lazy" src="img/home-oled.jpg" alt=""><figcaption><span class="ar">أسود (OLED)</span><span class="en">Black (OLED)</span></figcaption></figure>
+ <figure><img loading="lazy" src="img/quran.jpg" alt=""><figcaption><span class="ar">القرآن الكريم مع تلوين الكلمة المقروءة</span><span class="en">Quran with word highlighting</span></figcaption></figure>
+ <figure><img loading="lazy" src="img/hadith.jpg" alt=""><figcaption><span class="ar">الحديث الشريف</span><span class="en">Hadith</span></figcaption></figure>
+ <figure><img loading="lazy" src="img/azkar.jpg" alt=""><figcaption><span class="ar">الأذكار مع العدّاد</span><span class="en">Azkar with counter</span></figcaption></figure>
+ <figure><img loading="lazy" src="img/styles.jpg" alt=""><figcaption><span class="ar">اختيار شكل الشاشة</span><span class="en">Choosing a home style</span></figcaption></figure>
+ <figure><img loading="lazy" src="img/settings.jpg" alt=""><figcaption><span class="ar">الإعدادات</span><span class="en">Settings</span></figcaption></figure>
+ <figure><img loading="lazy" src="img/reminder.jpg" alt=""><figcaption><span class="ar">تذكير صامت بالأذكار</span><span class="en">Silent azkar reminder</span></figcaption></figure>
+ </div>
+</section>
+
+<section id="install">
+ <h2><span class="ar">طريقة التثبيت</span><span class="en">How to install</span></h2>
+ <ol class="steps">
+ <li><span class="ar">على التلفاز افتح متجر Google Play وثبّت تطبيق <b>Downloader</b>.</span><span class="en">On the TV, open Google Play and install the <b>Downloader</b> app.</span></li>
+ <li><span class="ar">اسمح له بتثبيت التطبيقات: الإعدادات ← تفضيلات الجهاز ← الأمان والقيود ← مصادر غير معروفة ← Downloader.</span><span class="en">Allow it to install apps: Settings → Device Preferences → Security &amp; restrictions → Unknown sources → Downloader.</span></li>
+ <li><span class="ar">في Downloader اكتب الرابط التالي ثم اضغط Go وثبّت التطبيق:</span><span class="en">In Downloader, type this address, press Go and install the app:</span><code dir="ltr">https://github.com/HaithamGhanem/noor-al-rahman-tv-launcher/releases/latest/download/NoorAlRahman-TV.apk</code></li>
+ <li><span class="ar">افتح «نور الرحمن»، ومن الإعدادات ← عام اختر «استبدال الشاشة الرئيسية» ثم «دائمًا».</span><span class="en">Open “Noor Al Rahman”, then Settings → General → “Replace the home screen” and choose “Always”.</span></li>
+ <li><span class="ar">اختياري: من الإعدادات ← الأذان فعّل «الوصول للوسائط» ليتمكن الأذان من إيقاف ما يُعرض ثم استئنافه.</span><span class="en">Optional: Settings → Adhan → enable media access so the adhan can pause and resume what is playing.</span></li>
+ </ol>
+ <p class="note"><span class="ar">أو من الكمبيوتر عبر ADB:</span><span class="en">Or from a computer with ADB:</span> <code dir="ltr" style="display:inline-block">adb install NoorAlRahman-TV.apk</code><br>
+ <span class="ar">جُرّب على Xiaomi Mi Box S (Android TV 9).</span><span class="en">Tested on Xiaomi Mi Box S (Android TV 9).</span></p>
+</section>
+
+<section id="privacy">
+ <h2><span class="ar">الخصوصية</span><span class="en">Privacy</span></h2>
+ <ul class="privacy">
+  <li><span class="ar">لا حساب، ولا إعلانات، ولا تتبّع. كل الإعدادات تبقى على تلفازك.</span><span class="en">No account, no ads, no tracking. All settings stay on your TV.</span></li>
+  <li><span class="ar">يُستخدم الإنترنت فقط لجلب الطقس، وتلاوات القرآن والأذان، والصوت الاختياري لقراءة الحديث (بمفتاح Azure الخاص بك إن رغبت).</span><span class="en">The internet is used only for the weather, Quran recitations and adhan audio, and the optional hadith voice (with your own Azure key, if you choose).</span></li>
+ </ul>
+</section>
+
+<section id="credits">
+ <h2><span class="ar">المصادر والشكر</span><span class="en">Sources &amp; credits</span></h2>
+ <ul class="privacy"><li><span class="ar">نص القرآن الكريم: مجمع الملك فهد لطباعة المصحف الشريف (رواية حفص) عبر quran.com، والتلاوات من quran.com و archive.org.</span><span class="en">Quran text: King Fahd Glorious Quran Printing Complex (Hafs) via quran.com; recitations from quran.com and archive.org.</span></li><li><span class="ar">الأحاديث: صحيح البخاري وصحيح مسلم من مشروع hadith-api المفتوح (fawazahmed0) و hadith-json.</span><span class="en">Hadith: Sahih al-Bukhari and Sahih Muslim from the open hadith-api (fawazahmed0) and hadith-json projects.</span></li><li><span class="ar">الخطوط: Amiri (رخصة OFL)، وخط حفص العثماني من مجمع الملك فهد، وخطوط ثمانية.</span><span class="en">Fonts: Amiri (OFL), KFGQPC Uthmanic Hafs, and Thmanyah.</span></li><li><span class="ar">الطقس: Open-Meteo. حساب المواقيت: طريقة PrayTimes.org.</span><span class="en">Weather: Open-Meteo. Prayer-time calculation: PrayTimes.org method.</span></li></ul>
+ <details><summary><span class="ar">صور المساجد (ويكيميديا كومنز)</span><span class="en">Mosque photos (Wikimedia Commons)</span></summary>
+  <ul class="photos"><li><a href="https://commons.wikimedia.org/wiki/File:Al-Masjid_An-Nabawi_(Bird's_Eye_View).jpg" target="_blank" rel="noopener">Prophet's Mosque — Madinah · Konevi (CC0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Exterior_of_the_Dome_of_the_Rock%2C_Jerusalem5.jpg" target="_blank" rel="noopener">Dome of the Rock — Al-Quds · Diego Delso (CC BY-SA 3.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Dome_of_the_Rock_%26_Chain.jpg" target="_blank" rel="noopener">Dome of the Rock — Al-Quds · Godot13 (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Al-Aqsa_Mosque_(NE_exposure).jpg" target="_blank" rel="noopener">Al-Aqsa Mosque — Al-Quds · Godot13 (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul%2C_Turkey_002.jpg" target="_blank" rel="noopener">Sultan Ahmed Mosque — Istanbul · Moonik (CC BY-SA 3.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniye_Mosque_exterior_view.JPG" target="_blank" rel="noopener">Süleymaniye Mosque — Istanbul · İhsan Deniz Kılıçoğlu (CC BY-SA 3.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:New_Mosque%2C_Istanbul%2C_from_Bosphorus.jpg" target="_blank" rel="noopener">New Mosque — Istanbul · Till Niermann (CC BY 3.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Yeni_Cami_in_Istanbul..0.jpg" target="_blank" rel="noopener">New Mosque — Istanbul · Ddovah (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Ortak%C3%B6y_Mosque_or_B%C3%BCy%C3%BCk_Mecidiye_Camii_(Grand_Imperial_Mosque_of_Sultan_Abd%C3%BClmecid)_in_Be%C5%9Fikta%C5%9F%2C_Istanbul%2C_T%C3%BCrkiye_(Ank_Kumar%2C_Infosys_Limited)_10.jpg" target="_blank" rel="noopener">Ortaköy Mosque — Istanbul · Ank Kumar (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:B%C3%BCy%C3%BCk_%C3%87aml%C4%B1ca_Camii.jpg" target="_blank" rel="noopener">Çamlıca Mosque — Istanbul · Mohemedşebir Farook (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Selimiye_Mosque_in_Edirne_01.jpg" target="_blank" rel="noopener">Selimiye Mosque — Edirne · BuhaM (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Ali_Mujtaba_WLM2015_FAISAL_MOSQUE_m_10.jpg" target="_blank" rel="noopener">Faisal Mosque — Islamabad · Ali Mujtaba (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Main_chamber_of_Badshahi_Mosque_2006.jpg" target="_blank" rel="noopener">Badshahi Mosque — Lahore · User:Amjad.m (CC BY 2.5)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Main_Entrance_of_Wazir_Khan_Mosque_with_Minaret%2C_Lahore.jpg" target="_blank" rel="noopener">Wazir Khan Mosque — Lahore · Muhammad Umair Mirza (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Grande_Mosqu%C3%A9e_de_Kairouan%2C_vue_d'ensemble.jpg" target="_blank" rel="noopener">Great Mosque of Kairouan · weetoon66 (CC BY-SA 2.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Kazan_Kul_Sharif_Mosque_2024-07-13_1322.jpg" target="_blank" rel="noopener">Kul Sharif Mosque — Kazan · Mike1979 Russia (CC BY-SA 3.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Kazan_Kul_Sharif_Mosque_2024-07-13_1333.jpg" target="_blank" rel="noopener">Kul Sharif Mosque — Kazan · Mike1979 Russia (CC BY-SA 3.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Kuwait_City_Grand_Mosque_Exterior_South_Facade_5.jpg" target="_blank" rel="noopener">Grand Mosque — Kuwait · Zairon (CC BY 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Sultan_Omar_Ali_Saifuddin_Mosque_02.jpg" target="_blank" rel="noopener">Omar Ali Saifuddien Mosque — Brunei · sam garza (CC BY 2.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Omar_Ali_Saifuddien_Mosque%2C_Bandar_Seri_Begawan%3B_March_2009.jpg" target="_blank" rel="noopener">Omar Ali Saifuddien Mosque — Brunei · Bernard Spragg. NZ (CC0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Omar_Ali_Saifuddien_Mosque%2C_Brunei%2C_April_2025_03.jpg" target="_blank" rel="noopener">Omar Ali Saifuddien Mosque — Brunei · Calistemon (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Terengganu_crystal_mosque.jpg" target="_blank" rel="noopener">Crystal Mosque — Terengganu · Leslieyeoh (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:MASJID_KRISTAL_TERENGGANU_2.JPG" target="_blank" rel="noopener">Crystal Mosque — Terengganu · Zaireey (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Putrajaya_Putra_Mosque_and_Perdana_Putra_Complex.jpg" target="_blank" rel="noopener">Putra Mosque — Putrajaya · Stefan Fussan (CC BY-SA 3.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Putrajaya_Malaysia_Putra-Mosque-05.jpg" target="_blank" rel="noopener">Putra Mosque — Putrajaya · CEphoto, Uwe Aranas (CC BY-SA 3.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Masjid_Sultan_Salahuddin_Abdul_Aziz_Night.jpg" target="_blank" rel="noopener">Sultan Salahuddin Abdul Aziz Mosque — Shah Alam · Danialnorizzat (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:SA-masjid-sultan-salahuddin-tasik.jpg" target="_blank" rel="noopener">Sultan Salahuddin Abdul Aziz Mosque — Shah Alam · Algazel (CC BY-SA 3.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Ubudiah_Mosque.jpg" target="_blank" rel="noopener">Ubudiah Mosque — Perak · Miss Prema Darshini (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Masjid_Ubudiah%2C_Kuala_Kangsar.JPG" target="_blank" rel="noopener">Ubudiah Mosque — Perak · Mszf 92 (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Grozny._Grozny-City_Towers._Mosque_The_Heart_of_Chechnya_PB040055_2200.jpg" target="_blank" rel="noopener">Heart of Chechnya Mosque — Grozny · Alexxx1979 (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Grozny._Grozny-City_Towers._Mosque_%22The_Heart_of_Chechnya%22_PB040173_2200.jpg" target="_blank" rel="noopener">Heart of Chechnya Mosque — Grozny · Alexxx1979 (CC BY-SA 4.0)</a></li><li><a href="https://commons.wikimedia.org/wiki/File:Samarra%2C_Iraq_(25270211056)_edited.jpg" target="_blank" rel="noopener">Great Mosque of Samarra · Chris Hoare (CC BY-SA 4.0)</a></li></ul>
+ </details>
+</section>
+
+<footer>
+ <span class="ar">نور الرحمن — صدقة جارية، نسأل الله القبول.</span><span class="en">Noor Al Rahman — an ongoing charity (sadaqah jariyah); may Allah accept it.</span><br>
+ <a href="https://github.com/HaithamGhanem/noor-al-rahman-tv-launcher/releases"><span class="ar">كل الإصدارات</span><span class="en">All releases</span></a>
+</footer>
+</div>
+<div class="lb" id="lb" onclick="this.style.display='none'"><img id="lbimg" alt=""></div>
+<script>
+function toggleLang(){var h=document.documentElement,en=h.classList.contains('lang-ar');
+ h.className=en?'lang-en':'lang-ar';h.lang=en?'en':'ar';h.dir=en?'ltr':'rtl';try{localStorage.setItem('noorLang',en?'en':'ar')}catch(e){}}
+(function(){var l=null;try{l=localStorage.getItem('noorLang')}catch(e){}
+ if(!l&&!(navigator.language||'').toLowerCase().startsWith('ar'))l='en';if(l==='en')toggleLang();})();
+document.querySelectorAll('figure img').forEach(function(i){i.onclick=function(){document.getElementById('lbimg').src=i.src;document.getElementById('lb').style.display='flex'}});
+</script>
+</body>
+</html>
