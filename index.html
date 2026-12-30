@@ -32,7 +32,7 @@ header.top{display:flex;justify-content:space-between;align-items:center;padding
 .cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1A1205;
  font-weight:700;font-size:21px;padding:14px 34px;border-radius:40px;text-decoration:none;box-shadow:0 8px 30px #D9B45B33}
 .cta:hover{filter:brightness(1.07)}
-.meta{color:var(--dim);font-size:15px;margin-top:12px}
+.meta{color:var(--dim);font-size:15px;margin-top:12px}.verdate{white-space:nowrap}
 .hero img{width:100%;max-width:1000px;border-radius:18px;border:2px solid #D9B45B88;margin-top:34px;box-shadow:0 20px 60px #0009}
 section{padding:46px 0}
 h2{color:var(--gold);font-size:34px;text-align:center;margin:0 0 26px}
@@ -74,7 +74,7 @@ footer{text-align:center;color:var(--dim);padding:40px 0 60px;font-size:16px;bor
  <p class="sub"><span class="ar">شاشة رئيسية إسلامية لأجهزة Android TV: مواقيت الصلاة والأذان، القرآن الكريم، الحديث الشريف، والأذكار — في مكان واحد على تلفازك.</span><span class="en">An Islamic home-screen launcher for Android TV: prayer times and adhan, the Holy Quran, Hadith and Azkar — all in one place on your TV.</span></p>
  <div class="rule">۞</div>
  <a class="cta" href="https://github.com/HaithamGhanem/noor-al-rahman-tv-launcher/releases/latest/download/NoorAlRahman-TV.apk">⬇ <span class="ar">تحميل التطبيق</span><span class="en">Download the app</span></a>
- <div class="meta"><span class="ar">الإصدار <span class="ver">1.2</span> · مجاني بالكامل · بلا إعلانات · يتطلب Android TV 8.0 أو أحدث</span><span class="en">Version <span class="ver">1.2</span> · Completely free · No ads · Requires Android TV 8.0 or newer</span></div>
+ <div class="meta"><span class="ar">الإصدار <span class="ver">1.3</span> · <span class="verdate" data-loc="ar-AE-u-ca-gregory-nu-latn">29 ديسمبر 2026</span> · مجاني بالكامل · بلا إعلانات · يتطلب Android TV 8.0 أو أحدث</span><span class="en">Version <span class="ver">1.3</span> · <span class="verdate" data-loc="en-GB">29 December 2026</span> · Completely free · No ads · Requires Android TV 8.0 or newer</span></div>
  <img src="img/home-clock.jpg" alt="Noor Al Rahman home screen">
 </div>
 
@@ -146,8 +146,9 @@ function toggleLang(){var h=document.documentElement,en=h.classList.contains('la
 (function(){var l=null;try{l=localStorage.getItem('noorLang')}catch(e){}
  if(!l&&!(navigator.language||'').toLowerCase().startsWith('ar'))l='en';if(l==='en')toggleLang();})();
 document.querySelectorAll('figure img').forEach(function(i){i.onclick=function(){document.getElementById('lbimg').src=i.src;document.getElementById('lb').style.display='flex'}});
-// show the newest release number without editing the page for each version
-fetch('https://api.github.com/repos/HaithamGhanem/noor-al-rahman-tv-launcher/releases/latest').then(function(r){return r.json()}).then(function(j){var v=(j.tag_name||'').replace(/^v/i,'');if(v)document.querySelectorAll('.ver').forEach(function(e){e.textContent=v})}).catch(function(){});
+// show the newest release's number and date without editing the page for each version
+fetch('https://api.github.com/repos/HaithamGhanem/noor-al-rahman-tv-launcher/releases/latest').then(function(r){return r.json()}).then(function(j){var v=(j.tag_name||'').replace(/^v/i,'');if(v)document.querySelectorAll('.ver').forEach(function(e){e.textContent=v});
+ var d=new Date(j.published_at||'');if(v&&!isNaN(d))document.querySelectorAll('.verdate').forEach(function(e){e.textContent=d.toLocaleDateString(e.getAttribute('data-loc'),{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Dubai'})})}).catch(function(){});
 </script>
 </body>
 </html>
